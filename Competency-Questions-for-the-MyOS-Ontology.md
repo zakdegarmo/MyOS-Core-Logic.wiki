@@ -1,4 +1,4 @@
-Competency Questions for the MyOS Ontology
+Competency Questions for MyOntology
 1. Self (⚹)
 
 Who is Self?
@@ -139,7 +139,7 @@ Where is The Nothing and Everything?
 
 How is The Nothing and Everything?
 
-Control Questions for the MyOS Ontology
+Control Questions for the MyOS-MyOntology
 Who is the MyOS?
 
 What is the purpose of MyOS?
