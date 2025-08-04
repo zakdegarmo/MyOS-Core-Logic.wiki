@@ -1,3 +1,22 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Existence">
+    <skos:prefLabel xml:lang="en">Existence</skos:prefLabel>
+    <skos:notation>🜄</skos:notation>
+    <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
+    <skos:note xml:lang="en" property="Who_is_Existence?">The question "Who is Existence?" is deeply philosophical and can only be answered metaphorically, as Existence itself is not a person or an agent... (The full text for "Who is Existence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="What_is_Existence?">"What is Existence?" is one of the most fundamental and profound questions in philosophy, metaphysics, and even physics... (The full text for "What is Existence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="When_is_Existence?">The question "When is Existence?" is deeply entwined with concepts of time, origins, and eternity... (The full text for "When is Existence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Why_is_Existence?">The question "Why is Existence?" is perhaps the most profound and difficult question in philosophy, often referred to as the meta-physical question... (The full text for "Why is Existence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Where_is_Existence?">You've asked "Where is Existence?" again! This is an excellent question that pushes the boundaries of our spatial understanding of abstract concepts... (The full text for "Where is Existence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="How_is_Existence?">The question "How is Existence?" delves into the mechanisms, modes, and conditions through which something exists, comes into being, or maintains its state of being... (The full text for "How is Existence?" goes here)...</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
+
+
 Existence
 🜄
 Who is Existence?
