@@ -1,3 +1,20 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Competency-Questions-for-the-MyOS-Ontology#W5H-Methodology">
+    <skos:prefLabel xml:lang="en">W5H Methodology</skos:prefLabel>
+    <skos:definition xml:lang="en">A method for in-depth examination and definition using the questions: Who, What, When, Where, Why, and How.</skos:definition>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Competency-Questions-for-the-MyOS-Ontology#Application-of-W5H">
+    <skos:prefLabel xml:lang="en">Application of W5H to MyOS-MyOntology</skos:prefLabel>
+    <skos:related rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Competency-Questions-for-the-MyOS-Ontology#W5H-Methodology"/>
+  </skos:Concept>
+
+</rdf:RDF>
+
+
 Competency Questions for MyOntology
 1. Self (⚹)
 
