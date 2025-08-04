@@ -1,3 +1,22 @@
+XML
+
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/ontology#MyOS">
+    <skos:prefLabel xml:lang="en">MyOS</skos:prefLabel>
+    <skos:note xml:lang="en" property="Who_is_MyOS?">The question "Who is MyOS?" is a creative personification... (all of the detailed text for "Who" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="What_is_the_purpose_of_MyOS?">The question "What is the purpose of MyOS?" assumes the metaphorical "My Operating System"... (all of the detailed text for "What" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="When_is_the_MyOS_active?">The question "When is the MyOS active?"... (all of the detailed text for "When" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Why_does_MyOS_exist?">The question "Why does MyOS exist?"... (all of the detailed text for "Why" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Where_does_MyOS_operate?">The question "Where does MyOS operate?"... (all of the detailed text for "Where" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="How_is_MyOS_powered?">The question "How is MyOS powered?"... (all of the detailed text for "How" goes here)...</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
+
+
 Control Questions
 MyOS
 Who is the MyOS?
