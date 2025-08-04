@@ -1,3 +1,26 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Symbiorithm">
+    <skos:prefLabel xml:lang="en">Symbiorithm</skos:prefLabel>
+    <skos:definition xml:lang="en">A dually recursive process where two parts are required to make one whole, as defined by the philosophical and alchemical principles of the ten pillars.</skos:definition>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Self"/>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Thought"/>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Logic"/>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Unity"/>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Existence"/>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Improvement"/>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Mastery"/>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Resonance"/>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Transcendence"/>
+    <skos:narrower rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/The-Nothing-and-Everything"/>
+    <skos:related rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Control-Questions:-MyOS"/>
+</skos:Concept>
+
+</rdf:RDF>
+
+
 "Omnia vincit Amor": "Love conquers All"
 
 "Voluntas super omnia, praeter amorem.": "Will above all, except love."
