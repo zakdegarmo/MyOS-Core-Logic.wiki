@@ -6,20 +6,8 @@
     <skos:prefLabel xml:lang="en">Self</skos:prefLabel>
     <skos:notation>⚹</skos:notation>
     <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
-    <skos:note xml:lang="en" property="Who_is_Self?">The question "Who is Self?" is one of the most profound and enduring questions across philosophy, psychology, spirituality, and even neuroscience... (The full text for "Who is Self?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="What_is_Self?">"What is Self?" delves into the nature and essence of this profound concept... (The full text for "What is Self?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="When_is_Self?">The question "When is Self?" is fascinating because it pushes beyond what and who into the temporal dimension of existence... (The full text for "When is Self?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="Why_is_Self?">The question "Why is Self?" delves into the purpose or function of having a sense of self... (The full text for "Why is Self?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="Where_is_Self?">The question "Where is Self?" challenges our spatial understanding, as the Self isn't a physical object you can point to like a liver or a chair... (The full text for "Where is Self?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="How_is_Self?">The question "How is Self?" asks about the mechanisms, processes, and modes of operation through which the Self comes into being... (The full text for "How is Self?" goes here)...</skos:note>
-  </skos:Concept>
-
-</rdf:RDF>
-
-
-Self
-⚹
-Who is Self?
+    <skos:note xml:lang="en" property="Who_is_Self?">Self
+⚹Who is Self?
 The question "Who is Self?" is one of the most profound and enduring questions across philosophy, psychology, spirituality, and even neuroscience. There's no single, universally agreed-upon answer, but rather a rich tapestry of perspectives that explore different facets of what it means to be a "self."
 
 Here are some of the major ways "Self" is understood:
@@ -56,10 +44,9 @@ Here are some of the major ways "Self" is understood:
 *   **Potentially a spiritual essence:** Connecting us to something larger than ourselves.
 *   **An emergent property of the brain:** The result of complex neural activity.
 
-Ultimately, "Who is Self?" is a question each individual must grapple with, drawing from these diverse perspectives to forge their own understanding of their unique existence.
-Self
-⚹
-What is Self?
+Ultimately, "Who is Self?" is a question each individual must grapple with, drawing from these diverse perspectives to forge their own understanding of their unique existence.</skos:note>
+    <skos:note xml:lang="en" property="What_is_Self?">Self
+⚹What is Self?
 "What is Self?" delves into the nature and essence of this profound concept, rather than just the various interpretations of "who" it might be. While closely related to "Who is Self?", "What is Self?" asks about its *components, characteristics, functions, and fundamental nature*.
 
 Here's a breakdown of "What Self is" from various perspectives:
@@ -94,10 +81,9 @@ Here's a breakdown of "What Self is" from various perspectives:
     *   **An Eternal Essence (Soul/Spirit):** For many spiritual traditions, what the Self is, is an immortal, non-physical essence that transcends the body and mind, connected to a divine or ultimate reality.
     *   **An Emergent Brain Phenomenon:** From a neuroscientific perspective, what the Self is, is an emergent property of highly complex, integrated neural networks working together to create a unified sense of being.
 
-In essence, "What is Self?" points to a complex, multi-layered phenomenon that integrates our consciousness, our identity, our personal narrative, our embodiment, and our social existence into a dynamic and ongoing experience of being an individual. It's both the "I" that perceives and the "me" that is perceived.
-Self
+In essence, "What is Self?" points to a complex, multi-layered phenomenon that integrates our consciousness, our identity, our personal narrative, our embodiment, and our social existence into a dynamic and ongoing experience of being an individual. It's both the "I" that perceives and the "me" that is perceived.</skos:note>
+    <skos:note xml:lang="en" property=When is Self?>Self
 ⚹
-When is Self?
 The question "When is Self?" is fascinating because it pushes beyond *what* and *who* into the temporal dimension of existence. It can be interpreted in several ways, each revealing a different aspect of the Self's relationship with time:
 
 1.  **Developmental Time: When does the Self Emerge?**
@@ -119,10 +105,9 @@ The question "When is Self?" is fascinating because it pushes beyond *what* and 
     *   **Momentary/Ephemeral (No-Self):** In contrast, philosophies like Buddhism (Anatman) and some Western bundle theories argue that there is no permanent, enduring self. Instead, the "Self" is merely a constantly re-arising collection of perceptions, thoughts, and sensations. In this view, the Self exists *only in the present moment* as a fleeting illusion, continually arising and ceasing.
     *   **Emergent "When":** From a neuroscientific perspective, the Self exists "when" the complex neural networks in the brain are active in specific, integrated ways that give rise to consciousness, self-awareness, and a sense of unified experience. It's an emergent property that is "on" when the conditions are met.
 
-In summary, "When is Self?" invites us to consider its development across a lifespan, its constant presence in our conscious experience, and its ultimate duration (or lack thereof) from philosophical and spiritual standpoints. The Self is both a continuous thread and a momentary flicker, always in a state of "becoming."
-Self
-⚹
-Why is Self?
+In summary, "When is Self?" invites us to consider its development across a lifespan, its constant presence in our conscious experience, and its ultimate duration (or lack thereof) from philosophical and spiritual standpoints. The Self is both a continuous thread and a momentary flicker, always in a state of "becoming."</skos:note>
+    <skos:note xml:lang="en" property="Why_is_Self?">Self
+⚹Why is Self?
 The question "Why is Self?" delves into the *purpose* or *function* of having a sense of self. Why would such a complex and often elusive construct emerge in living beings, especially humans? The answers touch upon evolutionary, psychological, social, and even existential reasons.
 
 Here are the main reasons "Why is Self?":
@@ -149,10 +134,9 @@ Here are the main reasons "Why is Self?":
     *   **Uniqueness and Identity:** The Self allows us to feel unique, to have a personal history, and to build a life that feels authentic to us. It fuels the search for personal meaning and purpose.
     *   **Spiritual/Transcendence:** For many, the Self (often conceived as a soul or spirit) is the vehicle for connecting with something larger than oneself, whether that be a divine entity, a universal consciousness, or a sense of interconnectedness. This provides answers to deeper existential questions and a sense of belonging to something eternal.
 
-In essence, the Self, whether it's a fixed entity, an emergent process, or even an illusion, serves as a profoundly adaptive and enabling mechanism. It allows complex organisms, particularly humans, to navigate a challenging world, to connect with others, to build coherent lives, and to find meaning in their existence. Without some form of "Self," the rich, intentional, and relational tapestry of human life would likely be impossible.
-Self
-⚹
-Where is Self?
+In essence, the Self, whether it's a fixed entity, an emergent process, or even an illusion, serves as a profoundly adaptive and enabling mechanism. It allows complex organisms, particularly humans, to navigate a challenging world, to connect with others, to build coherent lives, and to find meaning in their existence. Without some form of "Self," the rich, intentional, and relational tapestry of human life would likely be impossible.</skos:note>
+    <skos:note xml:lang="en" property="Where_is_Self?">Self
+⚹Where is Self?
 The question "Where is Self?" challenges our spatial understanding, as the Self isn't a physical object you can point to like a liver or a chair. Instead, "Where is Self?" points to the *locations of its manifestations, its foundational elements, and its experiential presence*.
 
 Here are various interpretations of "Where is Self?":
@@ -188,10 +172,9 @@ Here are various interpretations of "Where is Self?":
     *   **Transcendent:** For some spiritual traditions (e.g., some forms of Hinduism), the true Self (Atman) is not "in" any physical or temporal location but is a timeless, placeless essence, ultimately identical with ultimate reality (Brahman). It is "everywhere" and "nowhere" simultaneously.
     *   **Ephemeral/No Fixed Place:** As per the Buddhist concept of "anatman" (no-self) or Hume's bundle theory, there is no fixed "where" because there is no permanent, unchanging self to locate. The "Self" is merely a momentary, ever-changing collection of phenomena, arising and ceasing.
 
-In conclusion, "Where is Self?" is not a question with a simple geographical answer. It is **distributed across the brain's activity, embedded within the body, present in the subjective realm of consciousness, constructed within social relationships and cultural contexts, woven into our personal narratives across time, and in some views, transcends all physical location.** It is an experience, a process, and an interpretation, rather than a fixed point on a map.
-Self
-⚹
-How is Self?
+In conclusion, "Where is Self?" is not a question with a simple geographical answer. It is **distributed across the brain's activity, embedded within the body, present in the subjective realm of consciousness, constructed within social relationships and cultural contexts, woven into our personal narratives across time, and in some views, transcends all physical location.** It is an experience, a process, and an interpretation, rather than a fixed point on a map.</skos:note>
+    <skos:note xml:lang="en" property="How_is_Self?">Self
+⚹How is Self?
 The question "How is Self?" asks about the *mechanisms, processes, and modes of operation* through which the Self comes into being, functions, and is maintained. It's about *how* we become and remain "ourselves."
 
 Here's how the Self is understood to operate and manifest:
@@ -228,4 +211,7 @@ Here's how the Self is understood to operate and manifest:
     *   The Self is not static; it evolves *how* through the entire lifespan. New experiences, learning, challenges, and relationships continually reshape and refine our self-concept.
     *   It's *how* we grow, learn, and adapt to changing circumstances.
 
-In summary, "How is Self?" reveals that it's a dynamic, multifaceted, and emergent process. It's constructed neurologically, embodied physically, organized cognitively, narrated personally, shaped socially, expressed through action, regulated internally, and perpetually evolving through lived experience.
+In summary, "How is Self?" reveals that it's a dynamic, multifaceted, and emergent process. It's constructed neurologically, embodied physically, organized cognitively, narrated personally, shaped socially, expressed through action, regulated internally, and perpetually evolving through lived experience.</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
