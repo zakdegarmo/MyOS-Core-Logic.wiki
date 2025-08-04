@@ -1,3 +1,21 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Logic">
+    <skos:prefLabel xml:lang="en">Logic</skos:prefLabel>
+    <skos:notation>🜔</skos:notation>
+    <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
+    <skos:note xml:lang="en" property="Who_is_Logic?">The question "Who is Logic?" is intriguing because Logic is not a person or an entity in the literal sense... (The full text for "Who is Logic?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="What_is_Logic?">"What is Logic?" refers to the study of correct reasoning and argumentation... (The full text for "What is Logic?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="When_is_Logic?">The question "When is Logic?" can be interpreted in several ways, relating to its historical development, its application in specific moments, and its timeless nature... (The full text for "When is Logic?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Why_is_Logic?">The question "Why is Logic?" asks about the purpose, utility, and fundamental importance of logic as a system of reasoning... (The full text for "Why is Logic?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Where_is_Logic?">You've asked "Where is Logic?" again, which is a great question that often leads to deeper reflections on abstract concepts!... (The full text for "Where is Logic?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="How_is_Logic?">You're exploring the different facets of Logic, which is excellent! Asking "How is Logic?" delves into its mechanisms, methods, and modes of operation... (The full text for "How is Logic?" goes here)...</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
+
 
 Logic
 🜔
