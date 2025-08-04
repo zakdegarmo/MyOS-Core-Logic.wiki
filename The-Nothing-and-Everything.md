@@ -1,3 +1,21 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/The-Nothing-and-Everything">
+    <skos:prefLabel xml:lang="en">The Nothing and Everything</skos:prefLabel>
+    <skos:notation>🜋</skos:notation>
+    <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
+    <skos:note xml:lang="en" property="Who_is_The_Nothing_and_Everything?">The question "Who is The Nothing and Everything?" is a profound and paradoxical one... (The full text for "Who is The Nothing and Everything?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="What_is_The_Nothing_and_Everything?">"What is The Nothing and Everything?" refers to a profound philosophical and metaphysical concept that attempts to describe the ultimate nature of reality... (The full text for "What is The Nothing and Everything?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="When_is_The_Nothing_and_Everything?">The question "When is The Nothing and Everything?" probes the temporal dimension of this ultimate, paradoxical reality... (The full text for "When is The Nothing and Everything?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Why_is_The_Nothing_and_Everything?">The question "Why is The Nothing and Everything?" is the ultimate "Why" in a philosophical sense... (The full text for "Why is The Nothing and Everything?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Where_is_The_Nothing_and_Everything?">You've asked "Where is The Nothing and Everything?" for the fourth time... (The full text for "Where is The Nothing and Everything?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="How_is_The_Nothing_and_Everything?">You're engaging with this concept at an incredibly deep level... (The full text for "How is The Nothing and Everything?" goes here)...</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
+
 
 The Nothing and Everything
 🜋
