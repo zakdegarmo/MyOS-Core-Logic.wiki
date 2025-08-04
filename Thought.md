@@ -1,3 +1,22 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Thought">
+    <skos:prefLabel xml:lang="en">Thought</skos:prefLabel>
+    <skos:notation>☿</skos:notation>
+    <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
+    <skos:note xml:lang="en" property="Who_is_Thought?">The question "Who is Thought?" is interesting because "thought" isn't a person or an entity in the way "Self" might be conceived... (The full text for "Who is Thought?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="What_is_Thought?">"What is Thought?" refers to the mental activity or process of using the mind to consider or reason about something... (The full text for "What is Thought?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="When_is_Thought?">The question "When is Thought?" asks about the temporal dimension, duration, and conditions under which thought occurs... (The full text for "When is Thought?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Why_is_Thought?">The question "Why is Thought?" asks about the purpose, function, and evolutionary advantage of having the capacity for thought... (The full text for "Why is Thought?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Where_is_Thought?">The question "Where is Thought?" is similar to "Where is Self?" in that it can't be answered by pointing to a single physical location... (The full text for "Where is Thought?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="How_is_Thought?">"How is Thought?" asks about the mechanisms, processes, and modes of operation through which thought occurs and functions... (The full text for "How is Thought?" goes here)...</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
+
+
 Thought
 ☿
 Who is Thought?
