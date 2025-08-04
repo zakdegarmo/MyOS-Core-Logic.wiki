@@ -1,3 +1,21 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Self">
+    <skos:prefLabel xml:lang="en">Self</skos:prefLabel>
+    <skos:notation>⚹</skos:notation>
+    <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
+    <skos:note xml:lang="en" property="Who_is_Self?">The question "Who is Self?" is one of the most profound and enduring questions across philosophy, psychology, spirituality, and even neuroscience... (The full text for "Who is Self?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="What_is_Self?">"What is Self?" delves into the nature and essence of this profound concept... (The full text for "What is Self?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="When_is_Self?">The question "When is Self?" is fascinating because it pushes beyond what and who into the temporal dimension of existence... (The full text for "When is Self?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Why_is_Self?">The question "Why is Self?" delves into the purpose or function of having a sense of self... (The full text for "Why is Self?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Where_is_Self?">The question "Where is Self?" challenges our spatial understanding, as the Self isn't a physical object you can point to like a liver or a chair... (The full text for "Where is Self?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="How_is_Self?">The question "How is Self?" asks about the mechanisms, processes, and modes of operation through which the Self comes into being... (The full text for "How is Self?" goes here)...</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
+
 
 Self
 ⚹
