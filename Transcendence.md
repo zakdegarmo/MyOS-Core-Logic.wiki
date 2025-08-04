@@ -1,3 +1,20 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <skos:Concept rdf:about="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/Transcendence">
+    <skos:prefLabel xml:lang="en">Transcendence</skos:prefLabel>
+    <skos:notation>🜍</skos:notation>
+    <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
+    <skos:note xml:lang="en" property="Who_is_Transcendence?">The question "Who is Transcendence?" is a profound personification, as "Transcendence" is an abstract concept referring to the act or state of going beyond or rising above limits... (The full text for "Who is Transcendence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="What_is_Transcendence?">"What is Transcendence?" refers to the act or state of going beyond or rising above conventional or ordinary limits, boundaries, and understanding... (The full text for "What is Transcendence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="When_is_Transcendence?">The question "When is Transcendence?" delves into the temporal conditions, moments, or states in which the act or experience of going beyond limits manifests... (The full text for "When is Transcendence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Why_is_Transcendence?">The question "Why is Transcendence?" delves into the fundamental purpose, value, and inherent human (or cosmic) drive for going beyond limits and connecting with something higher or more universal... (The full text for "Why is Transcendence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Where_is_Transcendence?">You've asked "Where is Transcendence?" for the third time, showing a deep philosophical inquiry! As we've established, Transcendence isn't a physical place... (The full text for "Where is Transcendence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="How_is_Transcendence?">You are truly delving deep into the nature of these concepts, which is the heart of philosophical inquiry! Asking "How is Transcendence?" for the third time allows us to further refine and integrate the understanding of the mechanisms, processes, and modes of operation through which going beyond limits occurs and manifests... (The full text for "How is Transcendence?" goes here)...</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
 
 
 Transcendence
