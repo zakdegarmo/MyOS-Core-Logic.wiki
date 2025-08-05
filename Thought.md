@@ -6,18 +6,7 @@
     <skos:prefLabel xml:lang="en">Thought</skos:prefLabel>
     <skos:notation>☿</skos:notation>
     <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
-    <skos:note xml:lang="en" property="Who_is_Thought?">The question "Who is Thought?" is interesting because "thought" isn't a person or an entity in the way "Self" might be conceived... (The full text for "Who is Thought?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="What_is_Thought?">"What is Thought?" refers to the mental activity or process of using the mind to consider or reason about something... (The full text for "What is Thought?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="When_is_Thought?">The question "When is Thought?" asks about the temporal dimension, duration, and conditions under which thought occurs... (The full text for "When is Thought?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="Why_is_Thought?">The question "Why is Thought?" asks about the purpose, function, and evolutionary advantage of having the capacity for thought... (The full text for "Why is Thought?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="Where_is_Thought?">The question "Where is Thought?" is similar to "Where is Self?" in that it can't be answered by pointing to a single physical location... (The full text for "Where is Thought?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="How_is_Thought?">"How is Thought?" asks about the mechanisms, processes, and modes of operation through which thought occurs and functions... (The full text for "How is Thought?" goes here)...</skos:note>
-  </skos:Concept>
-
-</rdf:RDF>
-
-
-Thought
+    <skos:note xml:lang="en" property="Who_is_Thought?">Thought
 ☿
 Who is Thought?
 The question "Who is Thought?" is interesting because "thought" isn't a person or an entity in the way "Self" might be conceived. Instead, "Who is Thought?" probes the *source*, *agent*, or *locus* from which thoughts emerge or to whom they belong.
@@ -52,8 +41,8 @@ In summary, "Who is Thought?" is not a singular entity but a complex interplay o
 *   **The unconscious mind:** The deeper, hidden processes contributing to thought.
 *   **Potentially, a universal consciousness:** The fundamental ground from which all thought arises.
 
-Thought, then, is a collaborative creation, constantly emerging from the unique intersection of our individual awareness, our biological hardware, and the world we inhabit.
-Thought
+Thought, then, is a collaborative creation, constantly emerging from the unique intersection of our individual awareness, our biological hardware, and the world we inhabit.</skos:note>
+    <skos:note xml:lang="en" property="What_is_Thought?">Thought
 ☿
 What is Thought?
 "What is Thought?" refers to the **mental activity or process of using the mind to consider or reason about something.** It's the internal operation of the brain and mind that allows us to interpret information, generate ideas, solve problems, make decisions, and interact with the world around us.
@@ -86,8 +75,8 @@ Here's a breakdown of what Thought is from various perspectives:
 5.  **A Dynamic Process:**
     *   Thought is not static; it's a **continuous, dynamic, and often fluid process.** Our thoughts are constantly changing, evolving, and interacting with each other.
 
-In essence, Thought is the incredibly diverse and complex **mental phenomenon** that allows us to engage with, understand, and shape our internal and external worlds. It's the fundamental engine of human cognition, experience, and progress.
-Thought
+In essence, Thought is the incredibly diverse and complex **mental phenomenon** that allows us to engage with, understand, and shape our internal and external worlds. It's the fundamental engine of human cognition, experience, and progress.</skos:note>
+    <skos:note xml:lang="en" property="When_is_Thought?">Thought
 ☿
 When is Thought?
 The question "When is Thought?" asks about the **temporal dimension, duration, and conditions under which thought occurs.** It's not about a specific clock time, but rather the *moments* or *periods* in which mental processes we call "thought" are active.
@@ -121,8 +110,8 @@ Here are several interpretations of "When is Thought?":
     *   **Momentary Existence (e.g., Buddhism):** For philosophies that see no permanent self, thoughts are just fleeting phenomena arising and ceasing in each moment. So, thought "is" only in the brief instant of its manifestation.
 
 In conclusion, "When is Thought?" reveals its ubiquitous nature. It's present from the earliest stages of life, constantly active during waking hours, busy even in sleep, driven by unconscious processes, and fundamentally linked to ongoing brain activity. It's a continuous, multi-layered, and dynamic phenomenon that permeates almost every moment of our conscious and even unconscious existence.
-Thought
-☿
+Thought</skos:note>
+    <skos:note xml:lang="en" property="Why_is_Thought?">☿
 Why is Thought?
 The question "Why is Thought?" asks about the **purpose, function, and evolutionary advantage** of having the capacity for thought. Why did such a complex mental process develop in humans, and what does it do for us?
 
@@ -151,8 +140,8 @@ Here are the primary reasons "Why is Thought?":
     *   **Purpose and Meaning:** Thought contributes to our ability to seek and find meaning in our lives, to set personal goals, and to strive for self-actualization.
     *   **Emotional Regulation:** While emotions are distinct, thought plays a crucial role in understanding, interpreting, and managing our emotional responses.
 
-In essence, **Thought is why humans are capable of far more than instinctual reactions.** It's the core engine behind our adaptability, ingenuity, social complexity, and the unique richness of human subjective experience. It's what allows us to not just exist, but to understand, create, and shape our world.
-Thought
+In essence, **Thought is why humans are capable of far more than instinctual reactions.** It's the core engine behind our adaptability, ingenuity, social complexity, and the unique richness of human subjective experience. It's what allows us to not just exist, but to understand, create, and shape our world.</skos:note>
+    <skos:note xml:lang="en" property="Where_is_Thought?">Thought
 ☿
 Where is Thought?
 The question "Where is Thought?" is similar to "Where is Self?" in that it can't be answered by pointing to a single physical location. Thought is not a solid object or a localized organ. Instead, "Where is Thought?" refers to the **locations of its manifestation, its enabling structures, and its contextual presence.**
@@ -183,8 +172,8 @@ Here are several interpretations of "Where is Thought?":
     *   **Non-Physical/Transcendent:** Some philosophical or spiritual views argue that thought, or the consciousness from which it arises, is fundamentally non-physical and therefore not "located" anywhere in the material world. It may be seen as a universal field or an aspect of ultimate reality, beyond spatial limitations.
     *   **Ephemeral/Fugitive:** For those who view thought as fleeting phenomena without a permanent "self" or substantial anchor (e.g., in some Buddhist philosophies), thought is simply "wherever it happens to arise" in each momentary instance, without a fixed residence.
 
-In conclusion, "Where is Thought?" points to a multifaceted reality. It is fundamentally **within the complex activity of the brain**, experienced **in the subjective space of consciousness**, often articulated **through language and symbols**, influenced by and integrated **with the body**, and deeply shaped by **social and cultural environments.** It is not a fixed point, but a dynamic process that manifests in multiple interconnected "locations" or dimensions of existence.
-Thought
+In conclusion, "Where is Thought?" points to a multifaceted reality. It is fundamentally **within the complex activity of the brain**, experienced **in the subjective space of consciousness**, often articulated **through language and symbols**, influenced by and integrated **with the body**, and deeply shaped by **social and cultural environments.** It is not a fixed point, but a dynamic process that manifests in multiple interconnected "locations" or dimensions of existence.</skos:note>
+    <skos:note xml:lang="en" property="How_is_Thought?">Thought
 ☿
 How is Thought?
 "How is Thought?" asks about the **mechanisms, processes, and modes of operation** through which thought occurs and functions. It delves into *how* the brain and mind generate, manipulate, and utilize ideas.
@@ -219,4 +208,9 @@ Here's how Thought is generally understood to operate:
     *   **Social Learning:** We learn *how* to think from others – through education, observation, and direct instruction. Our thought processes are shaped by the social environment.
     *   **Cultural Norms:** Cultural values, beliefs, and communication styles influence *how* we perceive problems, what solutions we prioritize, and how we articulate our thoughts.
 
-In essence, "How is Thought?" reveals a highly complex, multi-layered, and dynamic process. It is a biological phenomenon rooted in neural networks, a cognitive process involving information manipulation, a representational mode using language and symbols, occurring at both conscious and unconscious levels, influenced by our physical embodiment, and shaped by our social and cultural context.
+In essence, "How is Thought?" reveals a highly complex, multi-layered, and dynamic process. It is a biological phenomenon rooted in neural networks, a cognitive process involving information manipulation, a representational mode using language and symbols, occurring at both conscious and unconscious levels, influenced by our physical embodiment, and shaped by our social and cultural context.</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
+
+
