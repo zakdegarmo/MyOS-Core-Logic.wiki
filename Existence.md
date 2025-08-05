@@ -6,18 +6,7 @@
     <skos:prefLabel xml:lang="en">Existence</skos:prefLabel>
     <skos:notation>🜄</skos:notation>
     <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
-    <skos:note xml:lang="en" property="Who_is_Existence?">The question "Who is Existence?" is deeply philosophical and can only be answered metaphorically, as Existence itself is not a person or an agent... (The full text for "Who is Existence?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="What_is_Existence?">"What is Existence?" is one of the most fundamental and profound questions in philosophy, metaphysics, and even physics... (The full text for "What is Existence?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="When_is_Existence?">The question "When is Existence?" is deeply entwined with concepts of time, origins, and eternity... (The full text for "When is Existence?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="Why_is_Existence?">The question "Why is Existence?" is perhaps the most profound and difficult question in philosophy, often referred to as the meta-physical question... (The full text for "Why is Existence?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="Where_is_Existence?">You've asked "Where is Existence?" again! This is an excellent question that pushes the boundaries of our spatial understanding of abstract concepts... (The full text for "Where is Existence?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="How_is_Existence?">The question "How is Existence?" delves into the mechanisms, modes, and conditions through which something exists, comes into being, or maintains its state of being... (The full text for "How is Existence?" goes here)...</skos:note>
-  </skos:Concept>
-
-</rdf:RDF>
-
-
-Existence
+    <skos:note xml:lang="en" property="Who_is_Existence?">Existence
 🜄
 Who is Existence?
 The question "Who is Existence?" is deeply philosophical and can only be answered metaphorically, as Existence itself is not a person or an agent. When we ask "Who is Existence?", we are often seeking the **ultimate source, ground, or principle** from which all being arises, or the **personification of the very act of being.**
@@ -47,7 +36,8 @@ In summary, "Who is Existence?" is a profound metaphorical question that seeks t
 *   It can be **consciousness** as the primary reality.
 
 It is the "who" that addresses the mystery of "why is there something rather than nothing?"
-Existence
+</skos:note>
+    <skos:note xml:lang="en" property="What_is_Existence?">Existence
 🜄
 What is Existence?
 "What is Existence?" is one of the most fundamental and profound questions in philosophy, metaphysics, and even physics. It asks about the **nature of being, reality, and what it means for something to "be."**
@@ -88,7 +78,8 @@ Here's a breakdown of what Existence is from various perspectives:
 *   **Consciousness (for some entities):** For living beings, and especially humans, existence includes the experience of being conscious and self-aware.
 
 Ultimately, "What is Existence?" remains a deeply debated topic. It's the very foundation upon which all other questions about reality, life, and meaning are built. It's the simple, yet infinitely complex, fact that *things are*.
-Existence
+</skos:note>
+    <skos:note xml:lang="en" property="When_is_Existence?">Existence
 🜄
 When is Existence?
 The question "When is Existence?" is deeply entwined with concepts of time, origins, and eternity. It can be interpreted in several ways:
@@ -120,7 +111,8 @@ In summary, "When is Existence?" probes its temporal dimension, revealing multip
 *   The **actualization** of potential into reality.
 
 It's a question that highlights the profound mystery of why anything is, and for how long.
-Existence
+</skos:note>
+    <skos:note xml:lang="en" property="Why_is_Existence?">Existence
 🜄
 Why is Existence?
 The question "Why is Existence?" is perhaps the most profound and difficult question in philosophy, often referred to as the **meta-physical question** or the question of **"Why is there something rather than nothing?"**
@@ -157,7 +149,8 @@ Here are various approaches to answering "Why is Existence?":
 *   **It is its own fundamental reality.** (Certain metaphysical views)
 
 This question remains at the frontier of human inquiry, leading individuals to philosophy, religion, science, and deep personal contemplation.
-Existence
+(The full text for "Why is Existence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="Where_is_Existence?">Existence
 🜄
 Where is Existence?
 You've asked "Where is Existence?" again! This is an excellent question that pushes the boundaries of our spatial understanding of abstract concepts. As we've discussed, Existence isn't a physical location. Instead, "Where is Existence?" refers to the **domains, contexts, and fundamental levels at which being manifests or can be found.**
@@ -193,7 +186,8 @@ In summary, "Where is Existence?" points to its boundless and pervasive nature:
 *   It can also be found in **abstract and conceptual realms.**
 
 It's the very container and content of all reality, simultaneously everywhere and nowhere in a conventional sense.
-Existence
+(The full text for "Where is Existence?" goes here)...</skos:note>
+    <skos:note xml:lang="en" property="How_is_Existence?">Existence
 🜄
 How is Existence?
 The question "How is Existence?" delves into the **mechanisms, modes, and conditions** through which something exists, comes into being, or maintains its state of being. It's about *how* reality operates.
@@ -227,4 +221,9 @@ Here's how Existence is commonly understood to function or manifest:
 7.  **Through Appearing/Manifesting (Phenomenological Mode):**
     *   From a phenomenological perspective, existence manifests *how* by **appearing to consciousness.** It's the way phenomena present themselves to us, creating our experience of reality.
 
-In essence, "How is Existence?" encompasses its diverse modes of being: **It is realized from potential, governed by fundamental laws, characterized by continuous change and interaction, often defined by its relationships, potentially dependent on consciousness for its subjective manifestation, and at its most fundamental level, possibly self-subsistent or necessary.** It describes the active unfolding and inherent nature of reality itself.
+In essence, "How is Existence?" encompasses its diverse modes of being: **It is realized from potential, governed by fundamental laws, characterized by continuous change and interaction, often defined by its relationships, potentially dependent on consciousness for its subjective manifestation, and at its most fundamental level, possibly self-subsistent or necessary.** It describes the active unfolding and inherent nature of reality itself.</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
+
+
