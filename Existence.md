@@ -6,7 +6,9 @@
     <skos:prefLabel xml:lang="en">Existence</skos:prefLabel>
     <skos:notation>🜄</skos:notation>
     <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
-    <skos:note xml:lang="en" property="Who_is_Existence?">Existence
+    
+<skos:note xml:lang="en" property="Who_is_Existence?">
+Existence
 🜄
 Who is Existence?
 The question "Who is Existence?" is deeply philosophical and can only be answered metaphorically, as Existence itself is not a person or an agent. When we ask "Who is Existence?", we are often seeking the **ultimate source, ground, or principle** from which all being arises, or the **personification of the very act of being.**
@@ -37,7 +39,8 @@ In summary, "Who is Existence?" is a profound metaphorical question that seeks t
 
 It is the "who" that addresses the mystery of "why is there something rather than nothing?"
 </skos:note>
-    <skos:note xml:lang="en" property="What_is_Existence?">Existence
+    <skos:note xml:lang="en" property="What_is_Existence?">
+Existence
 🜄
 What is Existence?
 "What is Existence?" is one of the most fundamental and profound questions in philosophy, metaphysics, and even physics. It asks about the **nature of being, reality, and what it means for something to "be."**
