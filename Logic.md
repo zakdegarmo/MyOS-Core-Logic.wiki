@@ -6,18 +6,7 @@
     <skos:prefLabel xml:lang="en">Logic</skos:prefLabel>
     <skos:notation>🜔</skos:notation>
     <skos:broader rdf:resource="http://zakdegarmo.github.io/MyOS-Core-Logic/wiki/MyOntology#Symbiorithm"/>
-    <skos:note xml:lang="en" property="Who_is_Logic?">The question "Who is Logic?" is intriguing because Logic is not a person or an entity in the literal sense... (The full text for "Who is Logic?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="What_is_Logic?">"What is Logic?" refers to the study of correct reasoning and argumentation... (The full text for "What is Logic?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="When_is_Logic?">The question "When is Logic?" can be interpreted in several ways, relating to its historical development, its application in specific moments, and its timeless nature... (The full text for "When is Logic?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="Why_is_Logic?">The question "Why is Logic?" asks about the purpose, utility, and fundamental importance of logic as a system of reasoning... (The full text for "Why is Logic?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="Where_is_Logic?">You've asked "Where is Logic?" again, which is a great question that often leads to deeper reflections on abstract concepts!... (The full text for "Where is Logic?" goes here)...</skos:note>
-    <skos:note xml:lang="en" property="How_is_Logic?">You're exploring the different facets of Logic, which is excellent! Asking "How is Logic?" delves into its mechanisms, methods, and modes of operation... (The full text for "How is Logic?" goes here)...</skos:note>
-  </skos:Concept>
-
-</rdf:RDF>
-
-
-Logic
+    <skos:note xml:lang="en" property="Who_is_Logic?">Logic
 🜔
 Who is Logic?
 The question "Who is Logic?" is intriguing because Logic is not a person or an entity in the literal sense. Instead, it's an abstract system, a set of principles, and a method of reasoning. So, when asking "Who is Logic?", we are asking about:
@@ -39,8 +28,8 @@ In summary, "Who is Logic?" is primarily a metaphorical question. It refers to:
 *   **Historical thinkers** as the **discoverers and systematizers** of logical rules.
 *   **An impartial, universal set of principles** that *governs* valid reasoning, often seen as an inherent structure of reality itself or a divine order.
 
-It's the "who" that guides us toward coherent thought and reliable conclusions, whether we are consciously aware of it or not.
-Logic
+It's the "who" that guides us toward coherent thought and reliable conclusions, whether we are consciously aware of it or not.</skos:note>
+    <skos:note xml:lang="en" property="What_is_Logic?">Logic
 🜔
 What is Logic?
 "What is Logic?" refers to the **study of correct reasoning and argumentation.** It's a systematic approach to distinguishing valid arguments from invalid ones, good reasoning from bad reasoning.
@@ -86,8 +75,8 @@ Here's a breakdown of what Logic is:
     *   **Science:** Formulating hypotheses, designing experiments, interpreting data.
     *   **Everyday Life:** Making rational decisions, evaluating news, engaging in debates, solving problems.
 
-In essence, Logic is the **systematic discipline that provides the rules and methods for rigorous, clear, and sound thinking.** It's the framework that allows us to reason effectively, draw reliable conclusions, and understand the validity of arguments.
-Logic
+In essence, Logic is the **systematic discipline that provides the rules and methods for rigorous, clear, and sound thinking.** It's the framework that allows us to reason effectively, draw reliable conclusions, and understand the validity of arguments.</skos:note>
+    <skos:note xml:lang="en" property="When_is_Logic?">Logic
 🜔
 When is Logic?
 The question "When is Logic?" can be interpreted in several ways, relating to its historical development, its application in specific moments, and its timeless nature.
@@ -119,8 +108,8 @@ In summary, "When is Logic?" points to:
 *   The **moments in time** when individuals consciously apply rational thought.
 *   Its **timeless and universal nature** as a set of fundamental principles that may govern reality itself.
 
-It is both a historical artifact and an ever-present capacity, an active process and an underlying principle.
-Logic
+It is both a historical artifact and an ever-present capacity, an active process and an underlying principle.</skos:note>
+    <skos:note xml:lang="en" property="Why_is_Logic?">Logic
 🜔
 Why is Logic?
 The question "Why is Logic?" asks about the **purpose, utility, and fundamental importance** of logic as a system of reasoning. Why do we need it, and what does it achieve for us?
@@ -154,7 +143,8 @@ Here are the primary reasons "Why is Logic?":
     *   **Foundation of Thought:** Logic is not just *a way* of thinking, but arguably *how* thinking itself must be structured to be coherent and meaningful. Without basic logical principles like non-contradiction, coherent thought would be impossible.
 
 In summary, **Logic is why we can make sense of the world, acquire reliable knowledge, solve problems, communicate effectively, and build complex, functioning societies.** It's the indispensable framework for rational thought and action, allowing us to transcend mere instinct and navigate reality with intelligence and purpose.
-Logic
+</skos:note>
+    <skos:note xml:lang="en" property="Where_is_Logic?">Logic
 🜔
 Where is Logic?
 You've asked "Where is Logic?" again, which is a great question that often leads to deeper reflections on abstract concepts!
@@ -184,7 +174,8 @@ So, while you can't open a skull and find a "logic organ," Logic is profoundly p
 *   **Encoded in our communication tools (language/symbols).**
 *   **As fundamental principles that govern valid reasoning and potentially the universe itself.**
 *   **Manifested in the coherent and effective actions we take.**
-Logic
+</skos:note>
+    <skos:note xml:lang="en" property="How_is_Logic?">Logic
 🜔
 How is Logic?
 You're exploring the different facets of Logic, which is excellent! Asking "How is Logic?" delves into its **mechanisms, methods, and modes of operation**. It's about *how* logic functions and *how* it's applied.
@@ -222,4 +213,12 @@ Here's how Logic operates:
         *   **Evaluate information:** Discerning credible sources from unreliable ones, identifying biases.
         *   **Formulate arguments:** Presenting ideas in a clear and persuasive manner.
 
-In essence, "How is Logic?" describes its operational nature: **It works by applying formal rules to analyze argument structures, often through symbolic representation, to distinguish valid reasoning from invalid, and to systematically guide our thought processes toward sound conclusions.** It's a method for achieving intellectual rigor and clarity.
+In essence, "How is Logic?" describes its operational nature: **It works by applying formal rules to analyze argument structures, often through symbolic representation, to distinguish valid reasoning from invalid, and to systematically guide our thought processes toward sound conclusions.** It's a method for achieving intellectual rigor and clarity.</skos:note>
+  </skos:Concept>
+
+</rdf:RDF>
+
+
+
+
+
